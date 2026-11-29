@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 (2026-11-29)
+
+- Added an optional experimental patch for BBC iPlayer on NVIDIA SHIELD 1.8.0 (build 137). It lets Android TV devices with 32-bit ARM app support pass the startup device check.
+
 ## 1.0.3 (2026-11-22)
 
 ### Changes

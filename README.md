@@ -2,9 +2,13 @@
 
 ## Get the right Android TV APK first
 
-The current patch requires **BBC iPlayer for Android TV 1.0.1 (build 101)**. This build is hard to find through ordinary APK searches. The phone app shares the same package name, and search results can also lead to older TV builds.
+The Android TV patch requires **BBC iPlayer for Android TV 1.0.1 (build 101)**. This build is hard to find through ordinary APK searches. The phone app shares the same package name, and search results can also lead to older TV builds.
 
 Use **Aurora Store in Anonymous mode** with our **Google TV Streamer (kirkwood)** profile. The walkthrough shows how to open the correct listing, check the build number, and save the APK for Morphe. [Watch the Aurora Store walkthrough](https://github.com/pholcroft/morphe-androidtv-patches/blob/feat/bbc-iplayer-1.0.1-preview/docs/bbc-iplayer/walkthroughs/README.md)
+
+## Experimental NVIDIA SHIELD patch
+
+Select **Make iPlayer SHIELD 1.8.0 work on more TVs** with the NVIDIA SHIELD APK (`com.nvidia.bbciplayer`, build 137). The patch changes the startup check to accept Android TV devices. The APK requires Android 10 or later and 32-bit ARM app support. Playback on other devices is unverified.
 
 ## Add the source to Morphe
 
@@ -16,4 +20,4 @@ If you started in Morphe, go to **Sources → UK TV Patches → Version** and ta
 
 This independent compatibility source is for use in the UK. Normal sign-in, geographic checks and DRM still apply.
 
-This repository distributes the [compatibility patch source](src/StreamerCompatibilityPatch.kt) and the compiled Morphe patch. Obtain the original app separately. The [Android TV fork](https://github.com/pholcroft/morphe-androidtv-patches/tree/acc875bc9ec0371f4eb1fd42bf8eed597f805781) includes the original build configuration.
+This repository distributes the [Android TV patch source](src/StreamerCompatibilityPatch.kt), [SHIELD patch source](src/ShieldCompatibilityPatch.kt) and compiled Morphe bundle. Obtain the original app separately. The [Android TV fork](https://github.com/pholcroft/morphe-androidtv-patches/tree/acc875bc9ec0371f4eb1fd42bf8eed597f805781) includes the original build configuration.
