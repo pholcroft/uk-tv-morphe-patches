@@ -23,9 +23,9 @@ val bbcIPlayerStreamerCompatibilityPatch = bytecodePatch(
         key = "modelCode",
         default = "X3",
         values = mapOf(
-            "Google TV Streamer (X3)" to "X3",
             "Chromecast with Google TV 4K (P1)" to "P1",
             "Chromecast with Google TV HD (X2)" to "X2",
+            "Google TV Streamer (X3)" to "X3",
         ),
         title = "TV model code",
         description = "Model code iPlayer puts in its user agent. Change it if BBC stops accepting the default.",

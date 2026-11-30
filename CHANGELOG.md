@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6 (2026-11-30)
+
+- **BBC iPlayer (Android TV):** the model code menu now lists `P1`, `X2`, then `X3`. The default is still `X3`.
+
 ## 1.0.5 (2026-11-30)
 
 - **BBC iPlayer (Android TV):** the patch now keeps iPlayer's own Google TV user agent and changes only the model code. Pick the model in the patch options: `X3` Google TV Streamer (default), `P1` Chromecast with Google TV 4K or `X2` Chromecast with Google TV HD.
