@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 (2026-11-30)
+
+- **BBC iPlayer (Android TV):** the patch writes its flags with `const/16`, so it keeps working if a later build moves registers. No change in behaviour.
+
 ## 1.0.6 (2026-11-30)
 
 - **BBC iPlayer (Android TV):** the model code menu now lists `P1`, `X2`, then `X3`. The default is still `X3`.
