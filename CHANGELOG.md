@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5 (2026-11-30)
+
+- **BBC iPlayer (Android TV):** the patch now keeps iPlayer's own Google TV user agent and changes only the model code. Pick the model in the patch options: `X3` Google TV Streamer (default), `P1` Chromecast with Google TV 4K or `X2` Chromecast with Google TV HD.
+- The bundle now declares the Android TV form factor, so Morphe Manager and Morphe Helper look for the TV build.
+- Built with Morphe Patcher 2.3.0. Needs Morphe Manager 2.5.0 or newer.
+
 ## 1.0.4 (2026-11-29)
 
 - Added an optional experimental patch for BBC iPlayer on NVIDIA SHIELD 1.8.0 (build 137). It lets Android TV devices with 32-bit ARM app support pass the startup device check.
