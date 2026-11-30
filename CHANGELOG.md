@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 (2026-11-30)
+
+- **BBC iPlayer (Android TV):** version 1.0.1 now has a note in Morphe Manager: use rushiranpise/helper-for-morphe (7.2.0 or newer) if you can't download the APK. The README leads with Morphe Helper and keeps the Aurora walkthrough as a fallback.
+
 ## 1.0.7 (2026-11-30)
 
 - **BBC iPlayer (Android TV):** the patch writes its flags with `const/16`, so it keeps working if a later build moves registers. No change in behaviour.
